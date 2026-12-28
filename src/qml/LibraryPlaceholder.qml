@@ -18,9 +18,10 @@ PlaceholderPage {
         if (Library.folders.length === 0) {
             return i18n("Choose a folder with your music in Settings.");
         }
-        return i18np("Add music to %2, or choose another folder in Settings.",
-                     "Add music to one of your music folders, or choose another folder in Settings.",
-                     Library.folders.length, Library.folders[0]);
+        if (Library.folders.length === 1) {
+            return i18nc("@info %1 is a folder path", "Add music to %1, or choose another folder in Settings.", Library.folders[0]);
+        }
+        return i18n("Add music to one of your music folders, or choose another folder in Settings.");
     }
 
     helpfulAction: Kirigami.Action {
