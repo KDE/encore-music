@@ -9,12 +9,33 @@ SPDX-License-Identifier: CC0-1.0
   <project_license>GPL-2.0-or-later</project_license>
   <content_rating type="oars-1.1"/>
   <name>Encore Music</name>
+  <name xml:lang="ca">Encore Music</name>
+  <name xml:lang="es">Encore Music</name>
+  <name xml:lang="lv">Encore Music</name>
+  <name xml:lang="nl">Encore Music</name>
+  <name xml:lang="pt-BR">Encore Music</name>
+  <name xml:lang="tr">Encore Müzik</name>
+  <name xml:lang="uk">Encore Music</name>
   <summary>Play your music collection</summary>
+  <summary xml:lang="ca">Reprodueix la vostra col·lecció de música</summary>
+  <summary xml:lang="es">Disfrute de su colección de música</summary>
+  <summary xml:lang="lv">Atskaņojiet savu mūzikas kolekciju</summary>
+  <summary xml:lang="nl">Speel uw muziekverzameling af</summary>
+  <summary xml:lang="pt-BR">Reproduza sua coleção de músicas</summary>
+  <summary xml:lang="tr">Müzik koleksiyonunu çalın</summary>
+  <summary xml:lang="uk">Відтворення вашої музичної збірки</summary>
   <developer id="kde.org">
     <name translate="no">KDE</name>
   </developer>
   <description>
     <p>A music player for Plasma Bigscreen, designed to be used with arrow navigation.</p>
+    <p xml:lang="ca">Un reproductor de música per al Plasma Bigscreen, dissenyat per a utilitzar-se navegant amb les fletxes.</p>
+    <p xml:lang="es">Reproductor musical para Plasma Bigscreen, diseñado para usar con navegación mediante puntero.</p>
+    <p xml:lang="lv">Mūzikas atskaņotājs, kas paredzēts „Plasma Bigscreen“ un pārvaldāms ar bultiņu taustiņiem.</p>
+    <p xml:lang="nl">Een muziekspeler voor Plasma Bigscreen, ontworpen voor gebruik met pijlnavigatie.</p>
+    <p xml:lang="pt-BR">Um reprodutor de música para o Plasma Bigscreen, projetado para ser utilizado com navegação por setas.</p>
+    <p xml:lang="tr">Plasma Büyükekran için bir müzikçalar; ok düğmeleriyle kullanım için tasarlanmıştır</p>
+    <p xml:lang="uk">Музичний програвач для Plasma Bigscreen, розроблено для використання навігації за допомогою стрілок.</p>
   </description>
   <launchable type="desktop-id">org.kde.encoremusic.desktop</launchable>
   <url type="homepage">https://invent.kde.org/devinlin/bigscreen-music</url>
