@@ -1,0 +1,412 @@
+# Translation of encoremusic.po to Catalan
+# Copyright (C) 2026 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+#
+# SPDX-FileCopyrightText: 2026 Josep M. Ferrer <txemaq@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: encore-music\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-29 01:02+0000\n"
+"PO-Revision-Date: 2026-12-29 11:53+0100\n"
+"Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
+"Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 25.04.0\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Josep M. Ferrer"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "txemaq@gmail.com"
+
+#: library/librarydata.cpp:60
+#, kde-format
+msgctxt "@info the artist of a compilation album"
+msgid "Various Artists"
+msgstr "Artistes diversos"
+
+#: library/librarydata.cpp:61
+#, kde-format
+msgid "Unknown artist"
+msgstr "Artista desconegut"
+
+#: library/librarydata.cpp:62
+#, kde-format
+msgid "Unknown album"
+msgstr "Àlbum desconegut"
+
+#: main.cpp:44 qml/Main.qml:17
+#, kde-format
+msgid "Encore Music"
+msgstr "Encore Music"
+
+#: main.cpp:46
+#, kde-format
+msgid "Play your music collection"
+msgstr "Reprodueix la vostra col·lecció de música"
+
+#: main.cpp:48
+#, kde-format
+msgid "© 2026 KDE Community"
+msgstr "© 2026 KDE Community"
+
+#: main.cpp:49
+#, kde-format
+msgid "Devin Lin"
+msgstr "Devin Lin"
+
+#: main.cpp:49
+#, kde-format
+msgid "Maintainer"
+msgstr "Mantenidor"
+
+#: main.cpp:62
+#, kde-format
+msgid "Audio files or folders to play"
+msgstr "Fitxers d'àudio o carpetes a reproduir"
+
+#: playback/player.cpp:295
+#, kde-format
+msgid "No music found to play"
+msgstr "No s'ha trobat música per a reproduir"
+
+#: playback/player.cpp:364
+#, kde-format
+msgctxt "@info %1 is a song title"
+msgid "Couldn't play “%1”"
+msgstr "No s'ha pogut reproduir «%1»"
+
+#: qml/AlbumPage.qml:27
+#, kde-format
+msgctxt "@info length of an album"
+msgid "1 min"
+msgid_plural "%1 min"
+msgstr[0] "1 min"
+msgstr[1] "%1 min"
+
+#: qml/AlbumPage.qml:29
+#, kde-format
+msgctxt "@info length of an album, in hours and minutes"
+msgid "%1 hr %2 min"
+msgstr "%1 hr %2 min"
+
+#: qml/AlbumPage.qml:79
+#, kde-format
+msgid "Album"
+msgstr "Àlbum"
+
+#: qml/AlbumPage.qml:85 qml/ArtistPage.qml:80 qml/HomePage.qml:46
+#: qml/SongsPage.qml:39
+#, kde-format
+msgid "1 song"
+msgid_plural "%1 songs"
+msgstr[0] "1 cançó"
+msgstr[1] "%1 cançons"
+
+#: qml/AlbumPage.qml:92 qml/ArtistPage.qml:86 qml/NowPlayingPage.qml:189
+#, kde-format
+msgid "Play"
+msgstr "Reprodueix"
+
+#: qml/AlbumPage.qml:99 qml/ArtistPage.qml:93 qml/NowPlayingPage.qml:163
+#, kde-format
+msgid "Shuffle"
+msgstr "Barreja"
+
+#: qml/AlbumPage.qml:106
+#, kde-format
+msgid "Go to artist"
+msgstr "Ves a l'artista"
+
+#: qml/AlbumPage.qml:138
+#, kde-format
+msgid "Disc %1"
+msgstr "Disc %1"
+
+#: qml/AlbumsPage.qml:20 qml/AlbumsPage.qml:34 qml/Main.qml:33
+#: qml/SearchPage.qml:106
+#, kde-format
+msgid "Albums"
+msgstr "Àlbums"
+
+#: qml/AlbumsPage.qml:35 qml/ArtistCard.qml:21 qml/ArtistPage.qml:79
+#: qml/HomePage.qml:47
+#, kde-format
+msgid "1 album"
+msgid_plural "%1 albums"
+msgstr[0] "1 àlbum"
+msgstr[1] "%1 àlbums"
+
+#: qml/ArtistPage.qml:75
+#, kde-format
+msgid "Artist"
+msgstr "Artista"
+
+#: qml/ArtistsPage.qml:21 qml/ArtistsPage.qml:35 qml/HomePage.qml:72
+#: qml/Main.qml:38 qml/SearchPage.qml:98
+#, kde-format
+msgid "Artists"
+msgstr "Artistes"
+
+#: qml/ArtistsPage.qml:36 qml/HomePage.qml:48
+#, kde-format
+msgid "1 artist"
+msgid_plural "%1 artists"
+msgstr[0] "1 artista"
+msgstr[1] "%1 artistes"
+
+#: qml/HomePage.qml:20 qml/Main.qml:28
+#, kde-format
+msgid "Home"
+msgstr "Inici"
+
+#: qml/HomePage.qml:42
+#, kde-format
+msgid "Your music"
+msgstr "La vostra música"
+
+#: qml/HomePage.qml:43
+#, kde-format
+msgid "Welcome"
+msgstr "Us donem la benvinguda"
+
+#: qml/HomePage.qml:53 qml/SongsPage.qml:48
+#, kde-format
+msgid "Shuffle all"
+msgstr "Barreja-ho tot"
+
+#: qml/HomePage.qml:61
+#, kde-format
+msgid "Recently added"
+msgstr "Afegits recentment"
+
+#: qml/LibraryPlaceholder.qml:13 qml/SettingsPage.qml:79
+#, kde-format
+msgid "Looking for music…"
+msgstr "S'està cercant música…"
+
+#: qml/LibraryPlaceholder.qml:13
+#, kde-format
+msgid "No music found"
+msgstr "No s'ha trobat música"
+
+#: qml/LibraryPlaceholder.qml:16 qml/SettingsPage.qml:80
+#, kde-format
+msgid "Checked 1 file"
+msgid_plural "Checked %1 files"
+msgstr[0] "S'ha revisat 1 fitxer"
+msgstr[1] "S'han revisat %1 fitxers"
+
+#: qml/LibraryPlaceholder.qml:19
+#, kde-format
+msgid "Choose a folder with your music in Settings."
+msgstr "Trieu una carpeta amb música a la configuració."
+
+#: qml/LibraryPlaceholder.qml:22
+#, kde-format
+msgctxt "@info %1 is a folder path"
+msgid "Add music to %1, or choose another folder in Settings."
+msgstr "Afegiu música a %1 o trieu una altra carpeta a la configuració."
+
+#: qml/LibraryPlaceholder.qml:24
+#, kde-format
+msgid ""
+"Add music to one of your music folders, or choose another folder in Settings."
+msgstr ""
+"Afegiu música a una de les carpetes de música o trieu una altra carpeta a la "
+"configuració."
+
+#: qml/LibraryPlaceholder.qml:28
+#, kde-format
+msgid "Choose music folders"
+msgstr "Trieu les carpetes de música"
+
+#: qml/Main.qml:43 qml/SearchPage.qml:114 qml/SongsPage.qml:20
+#: qml/SongsPage.qml:38
+#, kde-format
+msgid "Songs"
+msgstr "Cançons"
+
+#: qml/Main.qml:48 qml/Main.qml:51
+#, kde-format
+msgid "Playlists"
+msgstr "Llistes de reproducció"
+
+#: qml/Main.qml:53
+#, kde-format
+msgid "No playlists yet"
+msgstr "Encara no hi ha cap llista de reproducció"
+
+#: qml/Main.qml:54
+#, kde-format
+msgid "Playlists you create will appear here."
+msgstr "Aquí apareixeran les llistes de reproducció que creeu."
+
+#: qml/Main.qml:58 qml/SearchPage.qml:22 qml/SearchPage.qml:61
+#, kde-format
+msgid "Search"
+msgstr "Cerca"
+
+#: qml/Main.qml:164 qml/Main.qml:199 qml/SettingsPage.qml:18
+#, kde-format
+msgid "Settings"
+msgstr "Configuració"
+
+#: qml/NowPlayingButton.qml:25 qml/NowPlayingEntry.qml:28
+#, kde-format
+msgctxt "@action:button %1 is a song title, %2 its artist"
+msgid "Now playing: %1 by %2"
+msgstr "Ara s'està reproduint %1 de %2"
+
+#: qml/NowPlayingPage.qml:34
+#, kde-format
+msgid "Nothing is playing"
+msgstr "No s'està reproduint res"
+
+#: qml/NowPlayingPage.qml:91
+#, kde-format
+msgctxt "@info album title and release year"
+msgid "%1 · %2"
+msgstr "%1 · %2"
+
+#: qml/NowPlayingPage.qml:125
+#, kde-format
+msgid "Playback position"
+msgstr "Posició de reproducció"
+
+#: qml/NowPlayingPage.qml:174
+#, kde-format
+msgid "Previous"
+msgstr "Anterior"
+
+#: qml/NowPlayingPage.qml:189
+#, kde-format
+msgid "Pause"
+msgstr "Pausa"
+
+#: qml/NowPlayingPage.qml:199
+#, kde-format
+msgid "Next"
+msgstr "Següent"
+
+#: qml/NowPlayingPage.qml:212
+#, kde-format
+msgid "Repeat all"
+msgstr "Repeteix-ho tot"
+
+#: qml/NowPlayingPage.qml:213
+#, kde-format
+msgid "Repeat one"
+msgstr "Repeteix una"
+
+#: qml/NowPlayingPage.qml:214
+#, kde-format
+msgid "Repeat off"
+msgstr "Desactiva la repetició"
+
+#: qml/NowPlayingPage.qml:247
+#, kde-format
+msgid "Up next"
+msgstr "A continuació"
+
+#: qml/NowPlayingPage.qml:262
+#, kde-format
+msgid "Now playing"
+msgstr "Ara s'està reproduint"
+
+#: qml/SearchPage.qml:59
+#, kde-format
+msgid "Search songs, albums and artists"
+msgstr "Cerca cançons, àlbums i artistes"
+
+#: qml/SearchPage.qml:83
+#, kde-format
+msgid "No results for “%1”"
+msgstr "Sense resultats per «%1»"
+
+#: qml/SearchPage.qml:83
+#, kde-format
+msgid "Search your music"
+msgstr "Cerca a la vostra música"
+
+#: qml/SearchPage.qml:84
+#, kde-format
+msgid "Try a different spelling, or fewer words."
+msgstr "Proveu una ortografia diferent o menys paraules."
+
+#: qml/SearchPage.qml:84
+#, kde-format
+msgid "Find songs, albums and artists."
+msgstr "Cerca cançons, àlbums i artistes."
+
+#: qml/SettingsPage.qml:41
+#, kde-format
+msgid "Music folders"
+msgstr "Carpetes de música"
+
+#: qml/SettingsPage.qml:60
+#, kde-format
+msgid "Remove from the library"
+msgstr "Elimina de la biblioteca"
+
+#: qml/SettingsPage.qml:72
+#, kde-format
+msgid "Add folder…"
+msgstr "Afegeix una carpeta…"
+
+#: qml/SettingsPage.qml:79
+#, kde-format
+msgid "Check for new music"
+msgstr "Comprova si hi ha música nova"
+
+#: qml/SettingsPage.qml:81
+#, kde-format
+msgid "1 song in your library"
+msgid_plural "%1 songs in your library"
+msgstr[0] "1 cançó a la biblioteca"
+msgstr[1] "%1 cançons a la biblioteca"
+
+#: qml/SettingsPage.qml:91
+#, kde-format
+msgid "About"
+msgstr "Quant a"
+
+#: qml/SettingsPage.qml:105
+#, kde-format
+msgid "Add Music Folder"
+msgstr "Afegeix una carpeta de música"
+
+#: qml/SettingsPage.qml:121
+#, kde-format
+msgid "Remove %1?"
+msgstr "Elimino %1?"
+
+#: qml/SettingsPage.qml:125
+#, kde-format
+msgid ""
+"Its music will no longer appear in your library. The files themselves are "
+"not deleted."
+msgstr ""
+"La seva música ja no apareixerà a la vostra biblioteca. Els fitxers mateixos "
+"no se suprimeixen."
+
+#: qml/SettingsPage.qml:130
+#, kde-format
+msgid "Remove"
+msgstr "Elimina"
+
+#: qml/SongsPage.qml:71
+#, kde-format
+msgctxt "@info song artist and album"
+msgid "%1 · %2"
+msgstr "%1 · %2"

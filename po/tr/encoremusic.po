@@ -1,0 +1,409 @@
+# This file is distributed under the same license as the encore-music package.
+#
+# SPDX-FileCopyrightText: 2026 Emir SARI <emir_sari@icloud.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: encore-music\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-29 01:02+0000\n"
+"PO-Revision-Date: 2026-12-29 15:07+0300\n"
+"Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
+"Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Lokalize 26.12.0\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Emir SARI"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "emir_sari@icloud.com"
+
+#: library/librarydata.cpp:60
+#, kde-format
+msgctxt "@info the artist of a compilation album"
+msgid "Various Artists"
+msgstr "Çeşitli Sanatçılar"
+
+#: library/librarydata.cpp:61
+#, kde-format
+msgid "Unknown artist"
+msgstr "Bilinmeyen sanatçı"
+
+#: library/librarydata.cpp:62
+#, kde-format
+msgid "Unknown album"
+msgstr "Bilinmeyen albüm"
+
+#: main.cpp:44 qml/Main.qml:17
+#, kde-format
+msgid "Encore Music"
+msgstr "Encore Müzik"
+
+#: main.cpp:46
+#, kde-format
+msgid "Play your music collection"
+msgstr "Müzik koleksiyonunuzu çalın"
+
+#: main.cpp:48
+#, kde-format
+msgid "© 2026 KDE Community"
+msgstr "© 2026 KDE Topluluğu"
+
+#: main.cpp:49
+#, kde-format
+msgid "Devin Lin"
+msgstr "Devin Lin"
+
+#: main.cpp:49
+#, kde-format
+msgid "Maintainer"
+msgstr "uBakımcı"
+
+#: main.cpp:62
+#, kde-format
+msgid "Audio files or folders to play"
+msgstr "Çalınacak ses dosyaları veya klasörler"
+
+#: playback/player.cpp:295
+#, kde-format
+msgid "No music found to play"
+msgstr "Çalınacak müzik bulunamadı"
+
+#: playback/player.cpp:364
+#, kde-format
+msgctxt "@info %1 is a song title"
+msgid "Couldn't play “%1”"
+msgstr "“%1” çalınamadı"
+
+#: qml/AlbumPage.qml:27
+#, kde-format
+msgctxt "@info length of an album"
+msgid "1 min"
+msgid_plural "%1 min"
+msgstr[0] "1 dk"
+msgstr[1] "%1 dk"
+
+#: qml/AlbumPage.qml:29
+#, kde-format
+msgctxt "@info length of an album, in hours and minutes"
+msgid "%1 hr %2 min"
+msgstr "%1 sa %2 dk"
+
+#: qml/AlbumPage.qml:79
+#, kde-format
+msgid "Album"
+msgstr "Albüm"
+
+#: qml/AlbumPage.qml:85 qml/ArtistPage.qml:80 qml/HomePage.qml:46
+#: qml/SongsPage.qml:39
+#, kde-format
+msgid "1 song"
+msgid_plural "%1 songs"
+msgstr[0] "1 şarkı"
+msgstr[1] "%1 şarkı"
+
+#: qml/AlbumPage.qml:92 qml/ArtistPage.qml:86 qml/NowPlayingPage.qml:189
+#, kde-format
+msgid "Play"
+msgstr "Çal"
+
+#: qml/AlbumPage.qml:99 qml/ArtistPage.qml:93 qml/NowPlayingPage.qml:163
+#, kde-format
+msgid "Shuffle"
+msgstr "Karıştır"
+
+#: qml/AlbumPage.qml:106
+#, kde-format
+msgid "Go to artist"
+msgstr "Sanatçıya git"
+
+#: qml/AlbumPage.qml:138
+#, kde-format
+msgid "Disc %1"
+msgstr "Disk %1"
+
+#: qml/AlbumsPage.qml:20 qml/AlbumsPage.qml:34 qml/Main.qml:33
+#: qml/SearchPage.qml:106
+#, kde-format
+msgid "Albums"
+msgstr "Albümler"
+
+#: qml/AlbumsPage.qml:35 qml/ArtistCard.qml:21 qml/ArtistPage.qml:79
+#: qml/HomePage.qml:47
+#, kde-format
+msgid "1 album"
+msgid_plural "%1 albums"
+msgstr[0] "1 albüm"
+msgstr[1] "%1 albüm"
+
+#: qml/ArtistPage.qml:75
+#, kde-format
+msgid "Artist"
+msgstr "Sanatçı"
+
+#: qml/ArtistsPage.qml:21 qml/ArtistsPage.qml:35 qml/HomePage.qml:72
+#: qml/Main.qml:38 qml/SearchPage.qml:98
+#, kde-format
+msgid "Artists"
+msgstr "Sanatçılar"
+
+#: qml/ArtistsPage.qml:36 qml/HomePage.qml:48
+#, kde-format
+msgid "1 artist"
+msgid_plural "%1 artists"
+msgstr[0] "1 sanatçı"
+msgstr[1] "%1 sanatçı"
+
+#: qml/HomePage.qml:20 qml/Main.qml:28
+#, kde-format
+msgid "Home"
+msgstr "Ana Sayfa"
+
+#: qml/HomePage.qml:42
+#, kde-format
+msgid "Your music"
+msgstr "Müziğiniz"
+
+#: qml/HomePage.qml:43
+#, kde-format
+msgid "Welcome"
+msgstr "Hoş Geldiniz"
+
+#: qml/HomePage.qml:53 qml/SongsPage.qml:48
+#, kde-format
+msgid "Shuffle all"
+msgstr "Tümünü karıştır"
+
+#: qml/HomePage.qml:61
+#, kde-format
+msgid "Recently added"
+msgstr "Son eklenenler"
+
+#: qml/LibraryPlaceholder.qml:13 qml/SettingsPage.qml:79
+#, kde-format
+msgid "Looking for music…"
+msgstr "Müzik aranıyor…"
+
+#: qml/LibraryPlaceholder.qml:13
+#, kde-format
+msgid "No music found"
+msgstr "Bulunan müzik yok"
+
+#: qml/LibraryPlaceholder.qml:16 qml/SettingsPage.qml:80
+#, kde-format
+msgid "Checked 1 file"
+msgid_plural "Checked %1 files"
+msgstr[0] "1 dosya denetlendi"
+msgstr[1] "%1 dosya denetlendi"
+
+#: qml/LibraryPlaceholder.qml:19
+#, kde-format
+msgid "Choose a folder with your music in Settings."
+msgstr "Ayarlar’da müziklerinizin bulunduğu bir klasör seçin."
+
+#: qml/LibraryPlaceholder.qml:22
+#, kde-format
+msgctxt "@info %1 is a folder path"
+msgid "Add music to %1, or choose another folder in Settings."
+msgstr "%1 klasörüne müzik ekleyin veya Ayarlar’da başka bir klasör seçin."
+
+#: qml/LibraryPlaceholder.qml:24
+#, kde-format
+msgid ""
+"Add music to one of your music folders, or choose another folder in Settings."
+msgstr ""
+"Müzik klasörlerinizden birine müzik ekleyin veya Ayarlar’da başka bir klasör "
+"seçin."
+
+#: qml/LibraryPlaceholder.qml:28
+#, kde-format
+msgid "Choose music folders"
+msgstr "Müzik klasörlerini seç"
+
+#: qml/Main.qml:43 qml/SearchPage.qml:114 qml/SongsPage.qml:20
+#: qml/SongsPage.qml:38
+#, kde-format
+msgid "Songs"
+msgstr "Şarkılar"
+
+#: qml/Main.qml:48 qml/Main.qml:51
+#, kde-format
+msgid "Playlists"
+msgstr "Çalma Listeleri"
+
+#: qml/Main.qml:53
+#, kde-format
+msgid "No playlists yet"
+msgstr "Henüz çalma listesi yok"
+
+#: qml/Main.qml:54
+#, kde-format
+msgid "Playlists you create will appear here."
+msgstr "Oluşturduğunuz çalma listeleri burada görünür."
+
+#: qml/Main.qml:58 qml/SearchPage.qml:22 qml/SearchPage.qml:61
+#, kde-format
+msgid "Search"
+msgstr "Ara"
+
+#: qml/Main.qml:164 qml/Main.qml:199 qml/SettingsPage.qml:18
+#, kde-format
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: qml/NowPlayingButton.qml:25 qml/NowPlayingEntry.qml:28
+#, kde-format
+msgctxt "@action:button %1 is a song title, %2 its artist"
+msgid "Now playing: %1 by %2"
+msgstr "Şimdi çalınıyor: %1 (%2)"
+
+#: qml/NowPlayingPage.qml:34
+#, kde-format
+msgid "Nothing is playing"
+msgstr "Çalınan bir şey yok"
+
+#: qml/NowPlayingPage.qml:91
+#, kde-format
+msgctxt "@info album title and release year"
+msgid "%1 · %2"
+msgstr "%1 · %2"
+
+#: qml/NowPlayingPage.qml:125
+#, kde-format
+msgid "Playback position"
+msgstr "Çalma konumu"
+
+#: qml/NowPlayingPage.qml:174
+#, kde-format
+msgid "Previous"
+msgstr "Önceki"
+
+#: qml/NowPlayingPage.qml:189
+#, kde-format
+msgid "Pause"
+msgstr "Duraklat"
+
+#: qml/NowPlayingPage.qml:199
+#, kde-format
+msgid "Next"
+msgstr "Sonraki"
+
+#: qml/NowPlayingPage.qml:212
+#, kde-format
+msgid "Repeat all"
+msgstr "Tümünü yinele"
+
+#: qml/NowPlayingPage.qml:213
+#, kde-format
+msgid "Repeat one"
+msgstr "Birini yinele"
+
+#: qml/NowPlayingPage.qml:214
+#, kde-format
+msgid "Repeat off"
+msgstr "Yineleme kapalı"
+
+#: qml/NowPlayingPage.qml:247
+#, kde-format
+msgid "Up next"
+msgstr "Sıradaki"
+
+#: qml/NowPlayingPage.qml:262
+#, kde-format
+msgid "Now playing"
+msgstr "Şimdi çalınıyor"
+
+#: qml/SearchPage.qml:59
+#, kde-format
+msgid "Search songs, albums and artists"
+msgstr "Şarkı, albüm ve sanatçı ara"
+
+#: qml/SearchPage.qml:83
+#, kde-format
+msgid "No results for “%1”"
+msgstr "“%1” için sonuç yok"
+
+#: qml/SearchPage.qml:83
+#, kde-format
+msgid "Search your music"
+msgstr "Müziklerinizde arayın"
+
+#: qml/SearchPage.qml:84
+#, kde-format
+msgid "Try a different spelling, or fewer words."
+msgstr "Başka bir yazım veya daha az sözcük deneyin."
+
+#: qml/SearchPage.qml:84
+#, kde-format
+msgid "Find songs, albums and artists."
+msgstr "Şarkıları, albümleri ve sanatçıları bulun."
+
+#: qml/SettingsPage.qml:41
+#, kde-format
+msgid "Music folders"
+msgstr "Müzik klasörleri"
+
+#: qml/SettingsPage.qml:60
+#, kde-format
+msgid "Remove from the library"
+msgstr "Kitaplıktan kaldır"
+
+#: qml/SettingsPage.qml:72
+#, kde-format
+msgid "Add folder…"
+msgstr "Klasör ekle…"
+
+#: qml/SettingsPage.qml:79
+#, kde-format
+msgid "Check for new music"
+msgstr "Yeni müzikleri denetle"
+
+#: qml/SettingsPage.qml:81
+#, kde-format
+msgid "1 song in your library"
+msgid_plural "%1 songs in your library"
+msgstr[0] "Kitaplığınızda 1 şarkı var"
+msgstr[1] "Kitaplığınızda %1 şarkı var"
+
+#: qml/SettingsPage.qml:91
+#, kde-format
+msgid "About"
+msgstr "Hakkında"
+
+#: qml/SettingsPage.qml:105
+#, kde-format
+msgid "Add Music Folder"
+msgstr "Müzik Klasörü Ekle"
+
+#: qml/SettingsPage.qml:121
+#, kde-format
+msgid "Remove %1?"
+msgstr "%1 kaldırılsın mı?"
+
+#: qml/SettingsPage.qml:125
+#, kde-format
+msgid ""
+"Its music will no longer appear in your library. The files themselves are "
+"not deleted."
+msgstr ""
+"İçindeki müzikler artık kitaplığınızda görünmeyecek. Dosyaların kendisi "
+"silinmez."
+
+#: qml/SettingsPage.qml:130
+#, kde-format
+msgid "Remove"
+msgstr "Kaldır"
+
+#: qml/SongsPage.qml:71
+#, kde-format
+msgctxt "@info song artist and album"
+msgid "%1 · %2"
+msgstr "%1 · %2"
