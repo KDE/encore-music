@@ -12,6 +12,7 @@ SPDX-License-Identifier: CC0-1.0
   <name xml:lang="ca">Encore Music</name>
   <name xml:lang="cs">Encore Music</name>
   <name xml:lang="es">Encore Music</name>
+  <name xml:lang="it">Encore Music</name>
   <name xml:lang="ka">Encore Music</name>
   <name xml:lang="lv">Encore Music</name>
   <name xml:lang="nl">Encore Music</name>
@@ -23,6 +24,7 @@ SPDX-License-Identifier: CC0-1.0
   <summary xml:lang="ca">Reprodueix la vostra col·lecció de música</summary>
   <summary xml:lang="cs">Přehrávejte svou hudební sbírku</summary>
   <summary xml:lang="es">Disfrute de su colección de música</summary>
+  <summary xml:lang="it">Riproduci la tua raccolta musicale</summary>
   <summary xml:lang="ka">მუსიკის თქვენი კოლექციის დაკვრა</summary>
   <summary xml:lang="lv">Atskaņojiet savu mūzikas kolekciju</summary>
   <summary xml:lang="nl">Speel uw muziekverzameling af</summary>
@@ -38,6 +40,7 @@ SPDX-License-Identifier: CC0-1.0
     <p xml:lang="ca">Un reproductor de música per al Plasma Bigscreen, dissenyat per a utilitzar-se navegant amb les fletxes.</p>
     <p xml:lang="cs">Hudební přehrávač pro Plasma Bigscreen, určený k ovládání pomocíšipek.</p>
     <p xml:lang="es">Reproductor musical para Plasma Bigscreen, diseñado para usar con navegación mediante puntero.</p>
+    <p xml:lang="it">Un lettore musicale per Plasma Bigscreen, progettato per la navigazione tramite frecce.</p>
     <p xml:lang="ka">მუსიკის დამკვრელი Plasma Bigscreen-ისთვის. შექმნილია, რომ გამოყენებული იყოს ისრის ღილაკებით ნავიგაციით.</p>
     <p xml:lang="lv">Mūzikas atskaņotājs, kas paredzēts „Plasma Bigscreen“ un pārvaldāms ar bultiņu taustiņiem.</p>
     <p xml:lang="nl">Een muziekspeler voor Plasma Bigscreen, ontworpen voor gebruik met pijlnavigatie.</p>
