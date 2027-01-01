@@ -9,6 +9,7 @@ SPDX-License-Identifier: CC0-1.0
   <project_license>GPL-2.0-or-later</project_license>
   <content_rating type="oars-1.1"/>
   <name>Encore Music</name>
+  <name xml:lang="ar">موسيقى Encore</name>
   <name xml:lang="ca">Encore Music</name>
   <name xml:lang="cs">Encore Music</name>
   <name xml:lang="es">Encore Music</name>
@@ -20,7 +21,9 @@ SPDX-License-Identifier: CC0-1.0
   <name xml:lang="sl">Encore Music</name>
   <name xml:lang="tr">Encore Müzik</name>
   <name xml:lang="uk">Encore Music</name>
+  <name xml:lang="zh-CN">Encore Music 音乐播放器</name>
   <summary>Play your music collection</summary>
+  <summary xml:lang="ar">شغّل مجموعتك الموسيقية</summary>
   <summary xml:lang="ca">Reprodueix la vostra col·lecció de música</summary>
   <summary xml:lang="cs">Přehrávejte svou hudební sbírku</summary>
   <summary xml:lang="es">Disfrute de su colección de música</summary>
@@ -32,11 +35,13 @@ SPDX-License-Identifier: CC0-1.0
   <summary xml:lang="sl">Predvajajte svojo glasbeno zbirko</summary>
   <summary xml:lang="tr">Müzik koleksiyonunu çalın</summary>
   <summary xml:lang="uk">Відтворення вашої музичної збірки</summary>
+  <summary xml:lang="zh-CN">播放您收藏的音乐</summary>
   <developer id="kde.org">
     <name translate="no">KDE</name>
   </developer>
   <description>
     <p>A music player for Plasma Bigscreen, designed to be used with arrow navigation.</p>
+    <p xml:lang="ar">مشغّل موسيقى لـ Plasma Bigscreen، مصمّم للاستخدام مع التنقّل بالأسهم.</p>
     <p xml:lang="ca">Un reproductor de música per al Plasma Bigscreen, dissenyat per a utilitzar-se navegant amb les fletxes.</p>
     <p xml:lang="cs">Hudební přehrávač pro Plasma Bigscreen, určený k ovládání pomocíšipek.</p>
     <p xml:lang="es">Reproductor musical para Plasma Bigscreen, diseñado para usar con navegación mediante puntero.</p>
@@ -48,6 +53,7 @@ SPDX-License-Identifier: CC0-1.0
     <p xml:lang="sl">Predvajalnik glasbe za Plasma Bigscreen, zasnovan za upravljanje s puščičnimi tipkami.</p>
     <p xml:lang="tr">Plasma Büyükekran için bir müzikçalar; ok düğmeleriyle kullanım için tasarlanmıştır</p>
     <p xml:lang="uk">Музичний програвач для Plasma Bigscreen, розроблено для використання навігації за допомогою стрілок.</p>
+    <p xml:lang="zh-CN">针对 Plasma 大屏幕设计的音乐播放器，为方向键导航优化。</p>
   </description>
   <launchable type="desktop-id">org.kde.encoremusic.desktop</launchable>
   <url type="homepage">https://invent.kde.org/devinlin/bigscreen-music</url>
