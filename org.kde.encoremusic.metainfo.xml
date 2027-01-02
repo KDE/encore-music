@@ -18,6 +18,7 @@ SPDX-License-Identifier: CC0-1.0
   <name xml:lang="lv">Encore Music</name>
   <name xml:lang="nl">Encore Music</name>
   <name xml:lang="pt-BR">Encore Music</name>
+  <name xml:lang="ru">Encore Music</name>
   <name xml:lang="sl">Encore Music</name>
   <name xml:lang="tr">Encore Müzik</name>
   <name xml:lang="uk">Encore Music</name>
@@ -32,6 +33,7 @@ SPDX-License-Identifier: CC0-1.0
   <summary xml:lang="lv">Atskaņojiet savu mūzikas kolekciju</summary>
   <summary xml:lang="nl">Speel uw muziekverzameling af</summary>
   <summary xml:lang="pt-BR">Reproduza sua coleção de músicas</summary>
+  <summary xml:lang="ru">Воспроизведение музыкальной коллекции</summary>
   <summary xml:lang="sl">Predvajajte svojo glasbeno zbirko</summary>
   <summary xml:lang="tr">Müzik koleksiyonunu çalın</summary>
   <summary xml:lang="uk">Відтворення вашої музичної збірки</summary>
@@ -50,6 +52,7 @@ SPDX-License-Identifier: CC0-1.0
     <p xml:lang="lv">Mūzikas atskaņotājs, kas paredzēts „Plasma Bigscreen“ un pārvaldāms ar bultiņu taustiņiem.</p>
     <p xml:lang="nl">Een muziekspeler voor Plasma Bigscreen, ontworpen voor gebruik met pijlnavigatie.</p>
     <p xml:lang="pt-BR">Um reprodutor de música para o Plasma Bigscreen, projetado para ser utilizado com navegação por setas.</p>
+    <p xml:lang="ru">Музыкальный проигрыватель для Plasma Bigscreen, рассчитанный на управление клавишами со стрелками.</p>
     <p xml:lang="sl">Predvajalnik glasbe za Plasma Bigscreen, zasnovan za upravljanje s puščičnimi tipkami.</p>
     <p xml:lang="tr">Plasma Büyükekran için bir müzikçalar; ok düğmeleriyle kullanım için tasarlanmıştır</p>
     <p xml:lang="uk">Музичний програвач для Plasma Bigscreen, розроблено для використання навігації за допомогою стрілок.</p>
